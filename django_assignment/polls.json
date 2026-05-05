@@ -1,0 +1,35 @@
+[
+{
+    "model": "polls.question",
+    "pk": 1,
+    "fields": {
+        "question_text": "Ananas",
+        "pub_date": "2026-05-05T12:55:15Z"
+    }
+},
+{
+    "model": "polls.question",
+    "pk": 2,
+    "fields": {
+        "question_text": "Omena",
+        "pub_date": "2026-05-05T12:55:22Z"
+    }
+},
+{
+    "model": "polls.question",
+    "pk": 3,
+    "fields": {
+        "question_text": "Apina",
+        "pub_date": "2026-05-05T12:55:27Z"
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 1,
+    "fields": {
+        "question": 1,
+        "choice_text": "Kuuluuko ananas pizzaan?",
+        "votes": 1
+    }
+}
+]
